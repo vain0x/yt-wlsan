@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "yt-wlsan",
+  "version": "1.0",
+  "description": "Rewrites video links in the Watch Later playlist to remove list and index parameters",
+  "permissions": ["activeTab"],
+  "icons": {
+    "48": "icons/border-48.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/playlist*"],
+      "js": ["main.js"]
+    }
+  ]
+}
